@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "announcement": {
+    "enabled": false,
+    "titleFa": "اطلاعیه رسمی BlueVPN",
+    "titleEn": "BlueVPN Announcement",
+    "messageFa": "",
+    "messageEn": "",
+    "url": "https://t.me/blue_ai_vip",
+    "ctaFa": "مشاهده جزئیات",
+    "ctaEn": "View Details"
+  },
+  "storeBot": {
+    "handle": "@Bluevpn_vip_bot",
+    "url": "https://t.me/BlueVPN_vip_bot"
+  },
+  "support": {
+    "handle": "@BlueVPN_vipsupport",
+    "url": "https://t.me/BlueVPN_vipsupport",
+    "hoursFa": "پاسخگویی همه‌روزه از ۹ صبح تا ۱ بامداد"
+  },
+  "channels": [
+    {
+      "id": "tg-bluevpn-news",
+      "title": "کانال اطلاع‌رسانی BlueVPN",
+      "titleEn": "BlueVPN Official Updates",
+      "handle": "@blue_ai_vip",
+      "platform": "telegram",
+      "description": "اخبار سرورها، آپدیت هسته Xray و اطلاع‌رسانی‌های رسمی",
+      "descriptionEn": "Server news, Xray core updates & official announcements",
+      "url": "https://t.me/blue_ai_vip",
+      "tagFa": "تلگرام · اطلاع‌رسانی",
+      "tagEn": "Telegram · News"
+    },
+    {
+      "id": "tg-ai-prompts",
+      "title": "کانال آموزش هوش مصنوعی",
+      "titleEn": "AI Education & Prompts",
+      "handle": "@blueAipro",
+      "platform": "telegram",
+      "description": "آموزش رایگان هوش مصنوعی، ابزارهای AI و پرامپت‌های کاربردی",
+      "descriptionEn": "Free AI tutorials, workflows & ready-to-use prompts",
+      "url": "https://t.me/blueAipro",
+      "tagFa": "تلگرام · آموزش هوش مصنوعی",
+      "tagEn": "Telegram · AI Tutorials"
+    },
+    {
+      "id": "tg-blueai-store",
+      "title": "کانال خرید اشتراک هوش مصنوعی",
+      "titleEn": "AI Subscription Store",
+      "handle": "@blueAiStore",
+      "platform": "telegram",
+      "description": "خرید اکانت و اشتراک ابزارهای هوش مصنوعی (ChatGPT، Gemini و ...)",
+      "descriptionEn": "Verified AI subscriptions (ChatGPT, Gemini & more)",
+      "url": "https://t.me/blueAiStore",
+      "tagFa": "تلگرام · خرید اشتراک AI",
+      "tagEn": "Telegram · AI Store"
+    }
+  ]
+}
